@@ -1,0 +1,9 @@
+TrainPrompt exercise videos
+
+Body: built from a CC0 (public domain) base model.
+
+Highlighted muscles: muscle regions adapted from human-muscle-rig (c) 2026 Robin Neubauer,
+licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Adapted from BodyParts3D, (c) The Database Center for Life Science, licensed under
+CC Attribution 4.0 International (https://dbarchive.biosciencedbc.jp/en/bodyparts3d/).
+Changes: the regions were transferred to a different body, merged and smoothed.
